@@ -427,46 +427,8 @@
 </head>
 <body>
 
-<!-- POPUP 1 -->
-<div class="popup-overlay" id="popup1">
-  <div class="popup-box">
-    <div class="popup-titlebar">
-      <span>Microsoft Internet Explorer</span>
-      <div class="popup-close" onclick="closePopup('popup1','popup2')">X</div>
-    </div>
-    <div class="popup-content">
-      <p style="font-size:40px; margin:5px;">🌸🎂🌸</p>
-      <p><b>CRITICAL BIRTHDAY ALERT</b></p>
-      <p>Michelle's birthday has been detected on this computer.</p>
-      <p>You are <b>legally and morally obligated</b> to celebrate.</p>
-      <p>Failure to comply will result in bad vibes.</p>
-      <br>
-      <button class="popup-btn" onclick="closePopup('popup1','popup2')">I Accept</button>
-      <button class="popup-btn" onclick="closePopup('popup1','popup2')">I Also Accept</button>
-    </div>
-  </div>
-</div>
-
-<!-- POPUP 2 -->
-<div class="popup-overlay" id="popup2" style="display:none;">
-  <div class="popup-box">
-    <div class="popup-titlebar">
-      <span>🌺 Flower Warning</span>
-      <div class="popup-close" onclick="closePopup('popup2','popup3')">X</div>
-    </div>
-    <div class="popup-content">
-      <p>This website contains an <b>EXTREME</b> amount of flowers.</p>
-      <p>Side effects may include: happiness, nostalgia, cringing, and the urge to sign a guestbook.</p>
-      <p style="font-size:10px;">(Also the music can't be stopped. Sorry.)</p>
-      <br>
-      <button class="popup-btn" onclick="closePopup('popup2'); startTheExperience()">Enter the Garden</button>
-      <button class="popup-btn" onclick="closePopup('popup2'); startTheExperience()">I'm Allergic (Enter Anyway)</button>
-    </div>
-  </div>
-</div>
-
-<!-- POPUP 3 -->
-<div class="popup-overlay" id="popup3" style="display:none;">
+<!-- EYEBROW POPUP -->
+<div class="popup-overlay" id="popup3">
   <div class="popup-box">
     <div class="popup-titlebar">
       <span>Eyebrow Advisory System</span>
@@ -538,6 +500,7 @@
       <a href="#aim">💬 AIM Chat</a>
       <a href="#guestbook">📝 Guestbook</a>
       <a href="#" onclick="alert('🌸 HAPPY BIRTHDAY TO YOU 🌸\n🌺 HAPPY BIRTHDAY TO YOU 🌺\n🌷 HAPPY BIRTHDAY DEAR MICHELLE 🌷\n🌹 HAPPY BIRTHDAY TO YOU 🌹\n\nand please stop dyeing your eyebrows'); return false;">🎵 Sing Along</a>
+      <a href="#" onclick="launchStrawberries(); return false;">🍓 Surprise!!</a>
       <a href="#" onclick="launchMegaPetals(); return false;">🌺 FLOWER BOMB</a>
       <a href="#" onclick="document.body.style.transform='rotate(3deg)'; setTimeout(()=>document.body.style.transform='rotate(-3deg)',400); setTimeout(()=>document.body.style.transform='',800); return false;">🌀 Dizzy Mode</a>
       <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank">🔗 Cool Link</a>
@@ -576,13 +539,15 @@
       <div style="border: 2px dashed #FF69B4; padding: 20px; background: rgba(255,105,180,0.08); border-radius: 0;">
         <center>
           <span style="font-size: 18px; color: #FFB6C1; line-height: 1.8;">
-            happy birthday to someone who is genuinely one of the best people i know.
+            happy birthday to my favorite person on the planet.
             <br>
-            you make everything more fun, more chaotic, and more memorable.
+            you make everything better just by being there.
             <br>
-            so naturally i had to make you the worst website on the internet.
+            so obviously i had to build you the worst website on the internet
+            <br>
+            because you deserve nothing less.
             <br><br>
-            <span class="blink" style="font-size: 28px; color: #FF69B4;">you deserve this.</span>
+            <span class="blink" style="font-size: 28px; color: #FF69B4;">i love you babe</span>
             <br><br>
             <span style="font-size: 13px; color: #FF69B480;">(and also please stop dyeing your eyebrows. we'll get to that.)</span>
           </span>
@@ -786,25 +751,27 @@
 
       <div class="aim-window">
         <div class="aim-titlebar">
-          <span>xX_MichelleFan_Xx - Instant Message</span>
+          <span>xX_MichelleBF_Xx - Instant Message</span>
           <span style="cursor:pointer;" onclick="alert('You cannot close AIM. AIM is forever.')">X</span>
         </div>
         <div class="aim-body">
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> hey michelle</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> hey babe</div>
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> what</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> happy birthday</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> ty!! :)</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> i made you a website</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> omg why</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> because you deserve the worst</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> wait i mean the BEST</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> ...</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> also please stop dyeing your eyebrows</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> GOODBYE</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> happy birthday 🎂</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> aww ty!! :)</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> i made you a website</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> omg why would you do that</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> because i love you</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> and also i need to talk to you about your eyebrows</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> NO</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> michelle please. the eyebrows.</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> i'm breaking up with you</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> you can't break up with me on your birthday website</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> WATCH ME</div>
           <div class="aim-msg"><span style="color:#888; font-size:11px;">~*MiChElLe*~ has signed off.</span></div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> michelle wait</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> michelle</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> happy birthday tho</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> michelle</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> babe</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> i love you happy birthday</div>
         </div>
         <div class="aim-input-area">
           <input type="text" id="aimInput" placeholder="Type a message...">
@@ -916,6 +883,56 @@
 
       <div class="section-divider">🌸 · 🌺 · 🌷 · 🌹 · 🌻 · 🌼 · 🌸 · 🌺 · 🌷 · 🌹</div>
 
+      <!-- STRAWBERRY SECTION -->
+      <a name="strawberries"></a>
+      <div style="background: linear-gradient(to bottom, #FF000015, #FF634715, #FF000015); border: 3px double #FF0000; padding: 20px; margin: 15px 0; text-align: center;">
+        <span style="font-size: 26px; color: #FF6347; font-weight: bold;">
+          🍓 DEDICATED STRAWBERRY APPRECIATION ZONE 🍓
+        </span>
+        <br><br>
+        <span style="font-size: 15px; color: #FFB6C1; line-height: 2;">
+          Michelle, since it's your birthday, we got you your favorite treat:
+        </span>
+        <br><br>
+        <div id="strawberryReveal" style="font-size: 80px; cursor: pointer; transition: transform 0.3s;" onclick="this.style.transform='scale(1.5)'; setTimeout(()=>{this.style.transform=''; document.getElementById('strawberryPunchline').style.display='block';}, 300);">
+          🎁
+        </div>
+        <span style="font-size: 11px; color: #FF69B480;">click to open your gift</span>
+        <div id="strawberryPunchline" style="display:none;">
+          <br>
+          <div style="font-size: 70px; animation: wobble 0.3s ease-in-out infinite alternate;">🍓🍓🍓🍓🍓🍓🍓</div>
+          <br>
+          <span style="font-size: 22px; color: #FF6347; font-weight: bold;">STRAWBERRIES!!!</span>
+          <br><br>
+          <span style="font-size: 16px; color: #FFB6C1;">
+            your absolute favorite right?? 😈
+          </span>
+          <br><br>
+          <span style="font-size: 13px; color: #FF634780;">
+            (narrator: they were not her favorite. she hates them. her boyfriend knows this.)
+          </span>
+          <br><br>
+          <div style="background: #1a0022; border: 2px ridge #FF6347; padding: 12px; display: inline-block; max-width: 400px;">
+            <span style="font-size: 13px; color: #FF6347;">
+              <b>Official Strawberry Incident Report</b><br><br>
+            </span>
+            <span style="font-size: 12px; color: #FFB6C1; text-align: left; display: block;">
+              <b>Subject:</b> Michelle<br>
+              <b>Offense:</b> Hating strawberries, nature's perfect fruit<br>
+              <b>Severity:</b> High. Concerning. Possibly criminal.<br>
+              <b>Recommendation:</b> More strawberries until she learns to love them<br>
+              <b>Status:</b> <span style="color: #FF6347;">ONGOING</span>
+            </span>
+          </div>
+          <br><br>
+          <span style="font-size: 12px; color: #FF69B480;">
+            happy birthday babe. here's a cake 🎂 (strawberry flavored obviously)
+          </span>
+        </div>
+      </div>
+
+      <div class="section-divider">🌸 · 🌺 · 🌷 · 🌹 · 🌻 · 🌼 · 🌸 · 🌺 · 🌷 · 🌹</div>
+
       <!-- UNDER CONSTRUCTION -->
       <div style="text-align:center; padding:15px;">
         <span class="blink" style="font-size: 28px;">🚧🌸</span>
@@ -923,7 +940,7 @@
         <span class="blink" style="font-size: 28px;">🌸🚧</span>
         <br>
         <span style="font-size: 11px; color: #FF69B480;">
-          v2.0 will include: more photos, a quiz, a petition to save the eyebrows, and possibly a shrine
+          v2.0 will include: more photos, a quiz, a petition to save the eyebrows, and a strawberry-free zone (just kidding)
         </span>
       </div>
 
@@ -1061,24 +1078,29 @@ function sendAIM() {
   const body = document.querySelector('.aim-body');
   const div = document.createElement('div');
   div.className = 'aim-msg';
-  div.innerHTML = '<span class="aim-user" style="color:#0000FF;">xX_MichelleFan_Xx:</span> ' + msg;
+  div.innerHTML = '<span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> ' + msg;
   body.appendChild(div);
   input.value = '';
 
   setTimeout(() => {
     const responses = [
-      "i can't believe you made me a website",
-      "why is there an eyebrow section",
-      "i'm going to dye them HARDER now",
-      "this is the worst birthday gift ever",
+      "i can't believe my own boyfriend made this",
+      "why is there an eyebrow section. WHY.",
+      "i'm going to dye them HARDER now out of spite",
+      "this is the worst birthday gift ever and i've gotten socks",
       "...okay the photos are kind of funny",
-      "DELETE THIS",
-      "how do i report a website to the police",
-      "the flowers are nice though ngl",
-      "i'm never talking to you again",
-      "ok fine it's a little bit sweet. A LITTLE.",
-      "my eyebrows are FINE",
-      "brb dyeing my eyebrows out of spite"
+      "DELETE THIS OR WE'RE DONE",
+      "how do i report my boyfriend to the internet police",
+      "the flowers are nice though ngl 🌸",
+      "i'm never kissing you again",
+      "ok fine... it's a little bit sweet. A LITTLE.",
+      "my eyebrows are FINE leave them alone",
+      "brb dyeing my eyebrows even blonder",
+      "you're lucky i love you",
+      "i'm showing this to my mom so she knows what i deal with",
+      "is that a STRAWBERRY SECTION?? you're dead to me",
+      "if i see one more strawberry emoji i'm leaving",
+      "THE STRAWBERRY RAIN?? ARE YOU KIDDING ME"
     ];
     const reply = document.createElement('div');
     reply.className = 'aim-msg';
@@ -1109,12 +1131,152 @@ setInterval(() => {
 function startTheExperience() {
   launchPetals();
   launchMegaPetals();
+  playHappyBirthday();
+  spawnWolf();
   setInterval(() => {
     if (Math.random() > 0.95) {
       document.body.style.transform = 'rotate(' + ((Math.random() - 0.5) * 2) + 'deg)';
       setTimeout(() => { document.body.style.transform = ''; }, 800);
     }
   }, 3000);
+}
+
+// Happy Birthday MIDI-style audio via Web Audio API
+function playHappyBirthday() {
+  var ctx = new (window.AudioContext || window.webkitAudioContext)();
+  var notes = {
+    C4:261.63, D4:293.66, E4:329.63, F4:349.23, G4:392.00,
+    A4:440.00, Bb4:466.16, C5:523.25, D5:587.33
+  };
+  // Happy Birthday melody
+  var melody = [
+    ['C4',0.35],['C4',0.15],['D4',0.5],['C4',0.5],['F4',0.5],['E4',1],
+    ['C4',0.35],['C4',0.15],['D4',0.5],['C4',0.5],['G4',0.5],['F4',1],
+    ['C4',0.35],['C4',0.15],['C5',0.5],['A4',0.5],['F4',0.5],['E4',0.5],['D4',1],
+    ['Bb4',0.35],['Bb4',0.15],['A4',0.5],['F4',0.5],['G4',0.5],['F4',1]
+  ];
+  var t = ctx.currentTime + 0.1;
+  var tempo = 0.45;
+  function scheduleNote(freq, start, dur) {
+    var osc = ctx.createOscillator();
+    var gain = ctx.createGain();
+    osc.type = 'square';
+    osc.frequency.value = freq;
+    gain.gain.setValueAtTime(0.08, start);
+    gain.gain.exponentialRampToValueAtTime(0.001, start + dur * 0.9);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start(start);
+    osc.stop(start + dur);
+  }
+  for (var i = 0; i < melody.length; i++) {
+    scheduleNote(notes[melody[i][0]], t, melody[i][1] * tempo);
+    t += melody[i][1] * tempo;
+  }
+  // Loop it
+  var totalDuration = (t - ctx.currentTime) * 1000 + 500;
+  setInterval(function(){ playHappyBirthday(); }, totalDuration);
+}
+
+// Pixel wolf character
+function spawnWolf() {
+  var canvas = document.createElement('canvas');
+  canvas.width = 32;
+  canvas.height = 32;
+  canvas.style.cssText = 'position:fixed; bottom:28px; left:0; z-index:9998; pointer-events:none; image-rendering:pixelated; width:64px; height:64px;';
+  document.body.appendChild(canvas);
+  var c = canvas.getContext('2d');
+
+  var frames = [];
+  // Draw 4 frames of a pixel wolf running
+  function drawWolf(legFrame) {
+    c.clearRect(0,0,32,32);
+    var g = '#666'; // body grey
+    var d = '#444'; // dark grey
+    var w = '#fff'; // white
+    var e = '#0ff'; // cyan eyes
+    // Body
+    c.fillStyle = g;
+    c.fillRect(8,12,16,8); // torso
+    c.fillRect(6,10,4,6);  // neck
+    // Head
+    c.fillStyle = d;
+    c.fillRect(2,6,8,8);   // head
+    // Ears
+    c.fillRect(2,3,3,4);
+    c.fillRect(7,3,3,4);
+    // Snout
+    c.fillStyle = g;
+    c.fillRect(1,10,3,3);
+    // Nose
+    c.fillStyle = '#222';
+    c.fillRect(1,10,1,1);
+    // Eye
+    c.fillStyle = e;
+    c.fillRect(4,8,2,2);
+    // Tail
+    c.fillStyle = d;
+    c.fillRect(24,8,4,2);
+    c.fillRect(26,6,3,3);
+    c.fillRect(28,4,2,3);
+    // Legs (animated)
+    c.fillStyle = g;
+    if (legFrame === 0) {
+      c.fillRect(10,20,2,6); c.fillRect(16,20,2,5);
+      c.fillRect(20,20,2,6); c.fillRect(14,20,2,4);
+    } else if (legFrame === 1) {
+      c.fillRect(9,20,2,5); c.fillRect(17,20,2,6);
+      c.fillRect(13,20,2,5); c.fillRect(21,20,2,4);
+    } else if (legFrame === 2) {
+      c.fillRect(10,20,2,4); c.fillRect(16,20,2,6);
+      c.fillRect(20,20,2,5); c.fillRect(14,20,2,6);
+    } else {
+      c.fillRect(11,20,2,6); c.fillRect(15,20,2,4);
+      c.fillRect(19,20,2,5); c.fillRect(22,20,2,6);
+    }
+    // Belly highlight
+    c.fillStyle = '#888';
+    c.fillRect(10,16,12,2);
+  }
+
+  var frame = 0;
+  var x = -64;
+  var direction = 1;
+  var speed = 2.5;
+  var maxX = window.innerWidth;
+
+  window.addEventListener('resize', function(){ maxX = window.innerWidth; });
+
+  function animate() {
+    frame = (frame + 1) % 4;
+    drawWolf(frame);
+
+    x += speed * direction;
+    if (x > maxX) { direction = -1; canvas.style.transform = 'scaleX(-1)'; }
+    if (x < -64) { direction = 1; canvas.style.transform = 'scaleX(1)'; }
+    canvas.style.left = x + 'px';
+
+    setTimeout(animate, 120);
+  }
+  animate();
+}
+
+// Strawberry rain
+function launchStrawberries() {
+  for (var i = 0; i < 50; i++) {
+    setTimeout(function() {
+      var s = document.createElement('div');
+      s.className = 'petal';
+      s.textContent = '🍓';
+      s.style.left = Math.random() * window.innerWidth + 'px';
+      s.style.top = '-30px';
+      s.style.fontSize = (Math.random() * 20 + 20) + 'px';
+      s.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(s);
+      setTimeout(function() { s.remove(); }, 5000);
+    }, i * 60);
+  }
+  alert('🍓 STRAWBERRY RAIN 🍓\n\nMichelle\'s worst nightmare.');
 }
 
 // Right click protection
