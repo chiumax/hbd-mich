@@ -547,7 +547,7 @@
             <br>
             because you deserve nothing less.
             <br><br>
-            <span class="blink" style="font-size: 28px; color: #FF69B4;">i love you babe</span>
+            <span class="blink" style="font-size: 28px; color: #FF69B4;">you're stuck with me</span>
             <br><br>
             <span style="font-size: 13px; color: #FF69B480;">(and also please stop dyeing your eyebrows. we'll get to that.)</span>
           </span>
@@ -718,26 +718,6 @@
 
       <div class="section-divider">🌸 · 🌺 · 🌷 · 🌹 · 🌻 · 🌼 · 🌸 · 🌺 · 🌷 · 🌹</div>
 
-      <!-- SHIVA CORNER -->
-      <div class="shiva-section">
-        <span style="font-size: 18px; color: #FFB6C1;">
-          🏔️ bonus: shiva being epic in the himalayas 🏔️
-        </span>
-        <br>
-        <span style="font-size: 11px; color: #FF69B480;">not michelle but too cool not to include</span>
-        <br><br>
-        <div class="photo-frame" style="--rot: -2deg;">
-          <img src="photos/shiva1.jpg" alt="shiva nepal">
-          <div class="photo-caption">3200m and vibing</div>
-        </div>
-        <div class="photo-frame" style="--rot: 3deg;">
-          <img src="photos/shiva2.jpg" alt="shiva mountain">
-          <div class="photo-caption">actual main character energy</div>
-        </div>
-      </div>
-
-      <div class="section-divider">🌸 · 🌺 · 🌷 · 🌹 · 🌻 · 🌼 · 🌸 · 🌺 · 🌷 · 🌹</div>
-
       <!-- FAKE AIM CONVERSATION -->
       <a name="aim"></a>
       <center>
@@ -755,13 +735,13 @@
           <span style="cursor:pointer;" onclick="alert('You cannot close AIM. AIM is forever.')">X</span>
         </div>
         <div class="aim-body">
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> hey babe</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> hey michelle</div>
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> what</div>
           <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> happy birthday 🎂</div>
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> aww ty!! :)</div>
           <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> i made you a website</div>
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> omg why would you do that</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> because i love you</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> because you deserve the worst</div>
           <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> and also i need to talk to you about your eyebrows</div>
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> NO</div>
           <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> michelle please. the eyebrows.</div>
@@ -770,8 +750,8 @@
           <div class="aim-msg"><span class="aim-user" style="color:#FF0000;">~*MiChElLe*~:</span> WATCH ME</div>
           <div class="aim-msg"><span style="color:#888; font-size:11px;">~*MiChElLe*~ has signed off.</span></div>
           <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> michelle</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> babe</div>
-          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> i love you happy birthday</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> michelleeeee</div>
+          <div class="aim-msg"><span class="aim-user" style="color:#0000FF;">xX_MichelleBF_Xx:</span> happy birthday tho</div>
         </div>
         <div class="aim-input-area">
           <input type="text" id="aimInput" placeholder="Type a message...">
@@ -926,7 +906,7 @@
           </div>
           <br><br>
           <span style="font-size: 12px; color: #FF69B480;">
-            happy birthday babe. here's a cake 🎂 (strawberry flavored obviously)
+            happy birthday loser. here's a cake 🎂 (strawberry flavored obviously)
           </span>
         </div>
       </div>
@@ -1096,7 +1076,7 @@ function sendAIM() {
       "ok fine... it's a little bit sweet. A LITTLE.",
       "my eyebrows are FINE leave them alone",
       "brb dyeing my eyebrows even blonder",
-      "you're lucky i love you",
+      "you're lucky you're cute",
       "i'm showing this to my mom so she knows what i deal with",
       "is that a STRAWBERRY SECTION?? you're dead to me",
       "if i see one more strawberry emoji i'm leaving",
@@ -1178,48 +1158,53 @@ function playHappyBirthday() {
   setInterval(function(){ playHappyBirthday(); }, totalDuration);
 }
 
-// Pixel wolf character
+// Pixel wolf pack
 function spawnWolf() {
+  var wolfConfigs = [
+    { y: 28, size: 64, speed: 2.5, startX: -64, color: '#666', darkColor: '#444', eyeColor: '#0ff', delay: 0 },
+    { y: 28, size: 48, speed: 3.2, startX: -200, color: '#888', darkColor: '#555', eyeColor: '#ff0', delay: 600 },
+    { y: 28, size: 56, speed: 1.8, startX: -400, color: '#555', darkColor: '#333', eyeColor: '#f0f', delay: 1200 },
+    { y: 92, size: 40, speed: 3.8, startX: -100, color: '#777', darkColor: '#444', eyeColor: '#0f0', delay: 300 },
+    { y: 92, size: 52, speed: 2.2, startX: -300, color: '#999', darkColor: '#666', eyeColor: '#f66', delay: 900 },
+    { y: 70, size: 44, speed: 4.0, startX: -500, color: '#6a6a8a', darkColor: '#4a4a6a', eyeColor: '#0ff', delay: 1500 },
+    { y: 50, size: 36, speed: 3.5, startX: -150, color: '#8a7a6a', darkColor: '#5a4a3a', eyeColor: '#ff0', delay: 2000 },
+  ];
+
+  wolfConfigs.forEach(function(cfg) {
+    setTimeout(function() { createWolf(cfg); }, cfg.delay);
+  });
+}
+
+function createWolf(cfg) {
   var canvas = document.createElement('canvas');
   canvas.width = 32;
   canvas.height = 32;
-  canvas.style.cssText = 'position:fixed; bottom:28px; left:0; z-index:9998; pointer-events:none; image-rendering:pixelated; width:64px; height:64px;';
+  canvas.style.cssText = 'position:fixed; bottom:' + cfg.y + 'px; left:0; z-index:9998; pointer-events:none; image-rendering:pixelated; width:' + cfg.size + 'px; height:' + cfg.size + 'px;';
   document.body.appendChild(canvas);
   var c = canvas.getContext('2d');
 
-  var frames = [];
-  // Draw 4 frames of a pixel wolf running
   function drawWolf(legFrame) {
     c.clearRect(0,0,32,32);
-    var g = '#666'; // body grey
-    var d = '#444'; // dark grey
-    var w = '#fff'; // white
-    var e = '#0ff'; // cyan eyes
-    // Body
+    var g = cfg.color;
+    var d = cfg.darkColor;
+    var e = cfg.eyeColor;
     c.fillStyle = g;
-    c.fillRect(8,12,16,8); // torso
-    c.fillRect(6,10,4,6);  // neck
-    // Head
+    c.fillRect(8,12,16,8);
+    c.fillRect(6,10,4,6);
     c.fillStyle = d;
-    c.fillRect(2,6,8,8);   // head
-    // Ears
+    c.fillRect(2,6,8,8);
     c.fillRect(2,3,3,4);
     c.fillRect(7,3,3,4);
-    // Snout
     c.fillStyle = g;
     c.fillRect(1,10,3,3);
-    // Nose
     c.fillStyle = '#222';
     c.fillRect(1,10,1,1);
-    // Eye
     c.fillStyle = e;
     c.fillRect(4,8,2,2);
-    // Tail
     c.fillStyle = d;
     c.fillRect(24,8,4,2);
     c.fillRect(26,6,3,3);
     c.fillRect(28,4,2,3);
-    // Legs (animated)
     c.fillStyle = g;
     if (legFrame === 0) {
       c.fillRect(10,20,2,6); c.fillRect(16,20,2,5);
@@ -1234,29 +1219,25 @@ function spawnWolf() {
       c.fillRect(11,20,2,6); c.fillRect(15,20,2,4);
       c.fillRect(19,20,2,5); c.fillRect(22,20,2,6);
     }
-    // Belly highlight
-    c.fillStyle = '#888';
+    c.fillStyle = cfg.color.replace(/(.)/g, function(m,c,i){ return i>0 && i<4 ? String.fromCharCode(Math.min(c.charCodeAt(0)+2,102)) : c; });
     c.fillRect(10,16,12,2);
   }
 
   var frame = 0;
-  var x = -64;
+  var x = cfg.startX;
   var direction = 1;
-  var speed = 2.5;
+  var speed = cfg.speed;
   var maxX = window.innerWidth;
-
   window.addEventListener('resize', function(){ maxX = window.innerWidth; });
 
   function animate() {
     frame = (frame + 1) % 4;
     drawWolf(frame);
-
     x += speed * direction;
     if (x > maxX) { direction = -1; canvas.style.transform = 'scaleX(-1)'; }
-    if (x < -64) { direction = 1; canvas.style.transform = 'scaleX(1)'; }
+    if (x < -cfg.size) { direction = 1; canvas.style.transform = 'scaleX(1)'; }
     canvas.style.left = x + 'px';
-
-    setTimeout(animate, 120);
+    setTimeout(animate, 100 + Math.random() * 40);
   }
   animate();
 }
