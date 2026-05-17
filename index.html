@@ -541,7 +541,7 @@
           <span style="font-size: 18px; color: #FFB6C1; line-height: 1.8;">
             happy birthday to my favorite person on the planet.
             <br>
-            you make everything better just by being there.
+            come back soon i miss you hella and miss cuddling hella.
             <br>
             so obviously i had to build you the worst website on the internet
             <br>
@@ -1161,16 +1161,26 @@ function playHappyBirthday() {
 // Pixel wolf pack
 function spawnWolf() {
   var wolfConfigs = [
-    { y: 28, size: 64, speed: 2.5, startX: -64, color: '#666', darkColor: '#444', eyeColor: '#0ff', delay: 0 },
-    { y: 28, size: 48, speed: 3.2, startX: -200, color: '#888', darkColor: '#555', eyeColor: '#ff0', delay: 600 },
-    { y: 28, size: 56, speed: 1.8, startX: -400, color: '#555', darkColor: '#333', eyeColor: '#f0f', delay: 1200 },
-    { y: 92, size: 40, speed: 3.8, startX: -100, color: '#777', darkColor: '#444', eyeColor: '#0f0', delay: 300 },
-    { y: 92, size: 52, speed: 2.2, startX: -300, color: '#999', darkColor: '#666', eyeColor: '#f66', delay: 900 },
-    { y: 70, size: 44, speed: 4.0, startX: -500, color: '#6a6a8a', darkColor: '#4a4a6a', eyeColor: '#0ff', delay: 1500 },
-    { y: 50, size: 36, speed: 3.5, startX: -150, color: '#8a7a6a', darkColor: '#5a4a3a', eyeColor: '#ff0', delay: 2000 },
+    // right-runners
+    { y: 28, size: 64, speed: 2.5, startX: -64, dir: 1, spin: false, color: '#666', darkColor: '#444', eyeColor: '#0ff', delay: 0 },
+    { y: 28, size: 48, speed: 3.2, startX: -200, dir: 1, spin: false, color: '#888', darkColor: '#555', eyeColor: '#ff0', delay: 600 },
+    { y: 92, size: 40, speed: 3.8, startX: -100, dir: 1, spin: false, color: '#777', darkColor: '#444', eyeColor: '#0f0', delay: 300 },
+    { y: 70, size: 44, speed: 4.0, startX: -500, dir: 1, spin: false, color: '#6a6a8a', darkColor: '#4a4a6a', eyeColor: '#0ff', delay: 1500 },
+    { y: 50, size: 36, speed: 3.5, startX: -150, dir: 1, spin: false, color: '#8a7a6a', darkColor: '#5a4a3a', eyeColor: '#ff0', delay: 2000 },
+    // left-runners
+    { y: 28, size: 56, speed: 2.8, startX: 9999, dir: -1, spin: false, color: '#555', darkColor: '#333', eyeColor: '#f0f', delay: 400 },
+    { y: 92, size: 52, speed: 2.2, startX: 9999, dir: -1, spin: false, color: '#999', darkColor: '#666', eyeColor: '#f66', delay: 900 },
+    { y: 60, size: 42, speed: 3.6, startX: 9999, dir: -1, spin: false, color: '#7a6a5a', darkColor: '#4a3a2a', eyeColor: '#ff0', delay: 1800 },
+    { y: 40, size: 50, speed: 2.0, startX: 9999, dir: -1, spin: false, color: '#8888aa', darkColor: '#555577', eyeColor: '#f0f', delay: 700 },
+    { y: 75, size: 38, speed: 4.2, startX: 9999, dir: -1, spin: false, color: '#aa8866', darkColor: '#775533', eyeColor: '#0f0', delay: 2200 },
+    // spinny bois
+    { y: 45, size: 46, speed: 3.0, startX: -300, dir: 1, spin: true, color: '#ff69b4', darkColor: '#cc3388', eyeColor: '#fff', delay: 1000 },
+    { y: 85, size: 54, speed: 2.6, startX: 9999, dir: -1, spin: true, color: '#69b4ff', darkColor: '#3388cc', eyeColor: '#fff', delay: 1600 },
+    { y: 55, size: 34, speed: 4.5, startX: -100, dir: 1, spin: true, color: '#b4ff69', darkColor: '#88cc33', eyeColor: '#fff', delay: 2500 },
   ];
 
   wolfConfigs.forEach(function(cfg) {
+    if (cfg.startX === 9999) cfg.startX = window.innerWidth + 64;
     setTimeout(function() { createWolf(cfg); }, cfg.delay);
   });
 }
@@ -1225,18 +1235,26 @@ function createWolf(cfg) {
 
   var frame = 0;
   var x = cfg.startX;
-  var direction = 1;
+  var direction = cfg.dir;
   var speed = cfg.speed;
   var maxX = window.innerWidth;
+  var spinAngle = 0;
+  if (direction === -1) canvas.style.transform = 'scaleX(-1)';
   window.addEventListener('resize', function(){ maxX = window.innerWidth; });
 
   function animate() {
     frame = (frame + 1) % 4;
     drawWolf(frame);
     x += speed * direction;
-    if (x > maxX) { direction = -1; canvas.style.transform = 'scaleX(-1)'; }
-    if (x < -cfg.size) { direction = 1; canvas.style.transform = 'scaleX(1)'; }
+    if (x > maxX + cfg.size) { direction = -1; }
+    if (x < -cfg.size) { direction = 1; }
     canvas.style.left = x + 'px';
+    if (cfg.spin) {
+      spinAngle += 15;
+      canvas.style.transform = (direction === -1 ? 'scaleX(-1) ' : '') + 'rotate(' + spinAngle + 'deg)';
+    } else {
+      canvas.style.transform = direction === -1 ? 'scaleX(-1)' : 'scaleX(1)';
+    }
     setTimeout(animate, 100 + Math.random() * 40);
   }
   animate();
